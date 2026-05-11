@@ -1,0 +1,19 @@
+{
+  "name": "银龄记忆训练",
+  "short_name": "银龄记忆",
+  "description": "专为老年人设计的记忆力训练应用",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#FFF8F2",
+  "theme_color": "#E8915C",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "lang": "zh-CN"
+}
